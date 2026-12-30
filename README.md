@@ -1,4 +1,4 @@
-# KuGouConverter - 酷狗音乐格式转换器
+# KuGouConverter - 酷狗音乐格式转换器（现已不提供exe程序）
 
 <p align="center">
   <img src="resources/icons/app.png" alt="KuGouConverter Logo" width="128" height="128"/>
@@ -121,5 +121,5 @@ KuGouConverter/
 本项目基于 MIT 许可证开源。
 
 ---
-
+原因：由于本作者账号被github号封禁后，经过各种掰扯，也是吧GitHub账号解封了，但从此以后此仓库不再提供可执行exe程序，如需使用须下qt和cmake，编译运行，此仓库不再提供，后续此仓库会以新的面貌(新仓库)，出现届时此仓库将不再更新，并改为只读/归档，在这里感谢你的使用。
 <p align="center">Made with ❤️ for music lovers</p>
